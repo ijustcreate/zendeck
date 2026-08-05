@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "morning",
+      "name": "Morning",
+      "description": "bright teal water, soft ivory UI, active koi"
+    },
+    {
+      "id": "noon",
+      "name": "Noon",
+      "description": "clear high-sun water and stronger caustics"
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "description": "violet-blue water with warm lotus highlights"
+    },
+    {
+      "id": "night",
+      "name": "Night",
+      "description": "deep quiet water with minimal particles"
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "description": "cool muted water with extra ripples"
+    }
+  ],
+  "performancePresets": [
+    {
+      "id": "low",
+      "fpsCap": 12,
+      "maxFish": 4,
+      "maxParticles": 42,
+      "caustics": false
+    },
+    {
+      "id": "normal",
+      "fpsCap": 24,
+      "maxFish": 7,
+      "maxParticles": 80,
+      "caustics": true
+    },
+    {
+      "id": "display",
+      "fpsCap": 30,
+      "maxFish": 7,
+      "maxParticles": 110,
+      "caustics": true
+    }
+  ]
+}

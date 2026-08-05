@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "activeSlotId": "pond-slot-1",
+  "slots": [
+    {
+      "slotId": "pond-slot-1",
+      "name": "Morning Koi",
+      "createdAt": 1781726400000,
+      "updatedAt": 1781726400000,
+      "lastOpenedAt": 1781726400000,
+      "themeId": "morning",
+      "pond": {
+        "clarity": 0.86,
+        "mood": 0.72,
+        "bloom": 0.35,
+        "food": 0.15,
+        "visits": 0,
+        "totalOpenSeconds": 0
+      },
+      "fish": [],
+      "plants": [],
+      "settings": {
+        "lowPowerMode": false,
+        "fpsCap": 24,
+        "particles": "normal",
+        "soundEnabled": false,
+        "reducedMotion": false,
+        "showLabels": true,
+        "rippleSensitivity": "normal"
+      }
+    }
+  ]
+}

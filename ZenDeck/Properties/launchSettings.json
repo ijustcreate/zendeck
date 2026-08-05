@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ZenDeck (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ZenDeck (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

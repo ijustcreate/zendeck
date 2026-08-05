@@ -1,0 +1,43 @@
+# Local agent context and private planning notes
+.agents/
+AI_START_HERE.md
+docs/NEXT_VERSION_IMPLEMENTATION_PLAN.md
+
+# .NET / Visual Studio output
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+.vs/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.pdb
+*.binlog
+
+# Generated launchers, packages, and runtime bundles
+ZenDeck.exe
+ZenDeckApp/
+LauncherPublish/
+publish/
+AppPackages/
+BundleArtifacts/
+*.exe
+*.dll
+*.appx
+*.appxbundle
+*.appxupload
+*.msix
+*.msixupload
+*.nupkg
+*.snupkg
+
+# Local state, logs, and editor metadata
+ZenDeckData/
+logs/
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
